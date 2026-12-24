@@ -12,8 +12,8 @@ Further information on writing simulations in Alchemist can be found on [the off
 
 ## Prerequisites
 
-Alchemist requires a working installation of Java Runtime Environment 17 or newer.
-We recommend using the latest LTS OpenJDK from [Adoptium](https://adoptium.net/).
+Alchemist requires a working installation of Java Runtime Environment.
+We recommend using the latest compatible LTS OpenJDK from [Adoptium](https://adoptium.net/).
 
 ### Prerequisites with Docker
 

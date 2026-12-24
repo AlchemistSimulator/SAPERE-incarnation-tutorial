@@ -47,7 +47,7 @@ _move: &move
   - time-distribution:
       type: DiracComb
       parameters: [0.02]
-    type: Event
+    type: GenericReaction
     actions:
       - type: SAPEREWalkerRiseGradient
         parameters: [walker, 1.4, 0, 0, "gradient, Distance, #O", 2]
