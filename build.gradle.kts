@@ -84,7 +84,7 @@ File(rootProject.rootDir.path + "/src/main/yaml").listFiles()
                 args("--override", "terminate: { type: AfterTime, parameters: 10 }")
             }
         }
-        // task.dependsOn(classpathJar) // Uncomment to switch to jar-based cp resolution
+        // task.configure { dependsOn(classpathJar) } // Uncomment to switch to jar-based cp resolution
         runAll.configure { dependsOn(task) }
     }
     ?: error("Cannot list simulation files")
