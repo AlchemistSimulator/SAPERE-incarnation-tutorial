@@ -1,3 +1,43 @@
+## [1.106.7](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/compare/1.106.6...1.106.7) (2026-12-24)
+
+### Dependency updates
+
+* **deps:** update alchemist to v49 ([#979](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/979)) ([978fcf9](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/978fcf90229998f68aaaf9c6ddd1194c293251e5))
+* **deps:** update alchemist to v50.0.3 ([#987](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/987)) ([8e5414a](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/8e5414aaa74b82b7d4074b04d47c5d7d33e802ff))
+* **deps:** update dependency it.unibo.alchemist:alchemist to v50 ([#985](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/985)) ([f6a4530](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/f6a4530b39037c1651ef8a1faf65739cee62ae8b))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#984](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/984)) ([5d46294](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/5d4629459665bcadf38c5bf2afc58bfeca61e3f1))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#991](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/991)) ([5a0bd2a](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/5a0bd2aff56af43a229f662cb7863b4acb1232dd))
+* **deps:** update gradle to v9.8.1 ([#968](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/968)) ([27f6048](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/27f6048d95d1a9eea21aa3dbcd770da76043eeb8))
+* **deps:** update gradle to v9.8.2 ([#972](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/972)) ([5cad596](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/5cad596c037ff68e70a7318956f077710195037d))
+* **deps:** update gradle to v9.9.0 ([#986](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/986)) ([04fd0df](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/04fd0df45495f3b655148699b2a917425dd20b29))
+* **deps:** update node.js to 24.22 ([#971](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/971)) ([4544d30](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/4544d300817da21968203b80118ce92e4903ba83))
+* **deps:** update node.js to 26.14 ([#989](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/989)) ([a3f61de](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/a3f61de60267ef6bc7a9dd5519be5125214c121c))
+* **deps:** update node.js to 26.15 ([#990](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/990)) ([3d1b3a8](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/3d1b3a841a2f06be56bf7e1695e610e3205fe53d))
+* **deps:** update node.js to v26 ([58a1e0d](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/58a1e0d5791a8eb7f625faf63cdfe38912451cc7))
+
+### Bug Fixes
+
+* detect headless runs using system properties ([46e3ec3](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/46e3ec373958f470c4f8f8e261fc045feab0668d))
+* update types to Alchemist 50+ ([88a3549](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/88a35496c715866b909de48c0bbf99c5b1c46b4a))
+
+### Documentation
+
+* add troubleshooting tips for empty simulation window on Linux and Windows ([cd4d3c1](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/cd4d3c194cf7e9ee9439d755733b457c83067cbe))
+
+### Build and continuous integration
+
+* create agent instructions ([6c92eb0](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/6c92eb06d50b73bd9fd6cf60ca249c20e2f9285a))
+* **deps:** update actions/setup-node action to v7.1.0 ([b2113b9](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/b2113b9c04b40e43aa23a4cb93f6baf11e8b66cf))
+* **deps:** update actions/setup-node action to v7.2.0 ([#988](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/988)) ([b27507c](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/b27507ccca0b4af3db3f9cdc17f6e3d4dc1518d1))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.49 ([#970](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/970)) ([8028f89](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/8028f897ca681dcc21bad354e2be8b57b66e207b))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.50 ([c4c0269](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/c4c0269c0b40c86636805adda01303ab01937be4))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.51 ([#983](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/983)) ([9e6eea7](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/9e6eea77fdca7a45535dc86ab7e6d6d8e04f7607))
+* **deps:** update dependency macos github actions runner to v26 ([#973](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/issues/973)) ([85a7447](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/85a744772daafb7904bf721e79f7ec4e8d5b3ef1))
+* **deps:** update dependency ubuntu github actions runner to v26 ([32da70b](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/32da70b948f27f2b29f03b73af670fc44999bc79))
+* fix the warnings in the build file ([5584df0](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/5584df0733ab9ebfe859ca8189fdb39b12f945b0))
+* set the JVM 25 for gradle ([5773165](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/57731652d72d9b805cae141d054b308bbebb78ab))
+* update task dependency configuration for jar-based classpath resolution ([0430e31](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/commit/0430e31e770c46d25f5fd29ad565faf019dff461))
+
 ## [1.106.6](https://github.com/AlchemistSimulator/SAPERE-incarnation-tutorial/compare/1.106.5...1.106.6) (2026-10-06)
 
 ### Dependency updates
