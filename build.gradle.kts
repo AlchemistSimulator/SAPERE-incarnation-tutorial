@@ -1,5 +1,3 @@
-import java.awt.GraphicsEnvironment
-
 plugins {
     java
 }
@@ -49,6 +47,11 @@ val runAll by tasks.register<DefaultTask>("runAll") {
 }
 val isInCI = System.getenv("CI") == "true"
 /*
+ * Do not use GraphicsEnvironment.isHeadless() here: the JVM caches its result, so a Gradle daemon that once ran without
+ * a display would never show the graphical interface again. Environment variables are instead updated at every build.
+ */
+val hasNoDisplay = System.getProperty("os.name") == "Linux" && System.getenv("DISPLAY").isNullOrBlank()
+/*
  * Scan the folder with the simulation files, and create a task for each one of them.
  */
 File(rootProject.rootDir.path + "/src/main/yaml").listFiles()
@@ -62,7 +65,7 @@ File(rootProject.rootDir.path + "/src/main/yaml").listFiles()
             classpath = sourceSets["main"].runtimeClasspath
             args("run", it.absolutePath)
             // checks if the environment is headless
-            if (!(GraphicsEnvironment.isHeadless() || isInCI)) {
+            if (!(hasNoDisplay || isInCI)) {
                 args(
                     "--override",
                     """
