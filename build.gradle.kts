@@ -25,7 +25,7 @@ val alchemistGroup = "Run Alchemist"
  * This task creates a Jar file containing a description of the classpath, in order to prevent the java command
  * to be too long for the host OS to be executed.
  */
-val classpathJar by tasks.register<Jar>("classpathJar") {
+val classpathJar = tasks.register<Jar>("classpathJar") {
     group = alchemistGroup
     description = "Creates a jar file with a manifest pointing to all the jar resources needed for the runtime"
     archiveClassifier.set("classpath")
@@ -41,7 +41,7 @@ val classpathJar by tasks.register<Jar>("classpathJar") {
 /*
  * This task is used to run all experiments in sequence
  */
-val runAll by tasks.register<DefaultTask>("runAll") {
+val runAll = tasks.register<DefaultTask>("runAll") {
     group = alchemistGroup
     description = "Launches all simulations"
 }
@@ -58,7 +58,7 @@ File(rootProject.rootDir.path + "/src/main/yaml").listFiles()
     ?.filter { it.name.matches(Regex("""\d{2}-.*\.yml""")) }
     ?.sortedBy { it.nameWithoutExtension }
     ?.forEach {
-        val task by tasks.register<JavaExec>(it.nameWithoutExtension) {
+        val task = tasks.register<JavaExec>(it.nameWithoutExtension) {
             group = alchemistGroup
             description = "Launches simulation ${it.nameWithoutExtension}"
             mainClass.set("it.unibo.alchemist.Alchemist")
@@ -85,6 +85,6 @@ File(rootProject.rootDir.path + "/src/main/yaml").listFiles()
             }
         }
         // task.dependsOn(classpathJar) // Uncomment to switch to jar-based cp resolution
-        runAll.dependsOn(task)
+        runAll.configure { dependsOn(task) }
     }
     ?: error("Cannot list simulation files")
