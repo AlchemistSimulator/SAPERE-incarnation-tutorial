@@ -47,6 +47,15 @@ If an effect file named `SIMNAME.json` is present in the `effects/` folder, it w
 > The environment variable `CI` is used to determine whether the task is running in a headless continuous integration environment.  
 > If `CI=true` is set, the graphical interface will not be launched.
 
+### The window is empty or completely grey
+
+On some systems (for instance, Linux with Wayland and an NVIDIA graphics card),
+the simulation window may open but remain grey, due to issues with OpenGL acceleration.
+In this case, disable OpenGL by setting the `JAVA_TOOL_OPTIONS` environment variable when launching the simulation:
+
+- Linux and macOS: ``JAVA_TOOL_OPTIONS=-Dsun.java2d.opengl=false ./gradlew SIMNAME``
+- Windows (PowerShell): ``$env:JAVA_TOOL_OPTIONS="-Dsun.java2d.opengl=false"; ./gradlew SIMNAME``
+
 ## Exercises
 
 Use the provided simulation files and the documentation on [the official Alchemist website](https://alchemistsimulator.github.io) to complete the following exercises:
